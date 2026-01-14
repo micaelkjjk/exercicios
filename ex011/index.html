@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mídias em HTML5</title>
+</head>
+<body>
+    <h1>Imagem dinâmica</h1>
+    <p>Tente abrir esse site em vários dispositivos diferentes ou simplismente aumente e diminua o tamanho no seu navegador</p>
+    <picture>
+        <source media="(max-width: 750px)" srcset="imagens/foto-p.png" type="image/png">
+        <source media="(max-width: 1050px )" srcset="imagens/foto-m.png" type="image/png">
+        <img src="imagens/foto-g.png" alt="Imagem flexível">
+    </picture>
+
+    <p>Ir para a <a href="pg002.html" rel="next">página 2</a></p>
+
+    <h1>Reproduzindo áudio</h1>
+    <p>Vamos aprender a reproduzir áudios em HTML5</p>
+    <audio src="midia/videoplayback.m4a" audioplay controls></audio>
+    <!--MP3 WAV OGG, TODOS OS NAVEGADORES TEM COMPATIBILIDADE --> 
+    <hr>
+    <audio preload="metadata" autoplay loop controls>
+        <source src="midia/videoplayback.wav" type="audio/wav">
+        <source src="midia/videoplayback.mp3" type="audio/mpeg">
+        <source src="midia/videoplayback.m4a" type="audio/m4a">
+        <p>Infelizmente seu navegador não consegue reproduzir o áudio.</p>
+    </audio>
+</body>
+</html>
